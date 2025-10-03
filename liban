@@ -1,0 +1,42 @@
+# Option 1: Split into individual files
+
+
+I can create each file separately inside the canvas (like `pages/index.jsx`, `components/Header.jsx`, etc.) so you can copy them one by one.
+
+
+# Option 2: Repo zip
+
+
+I can generate a `.zip` containing the entire repo with all files already structured (`pages/`, `components/`, `lib/`, `data/`, etc.) and give you a download link.
+
+
+# Option 3: Git commands
+
+
+If you prefer to create the repo yourself and push:
+
+
+```bash
+# clone your empty GitHub repo
+git clone git@github.com:yourname/white-tee-store.git
+cd white-tee-store
+
+
+# copy all scaffold files here
+# (either from the canvas or the zip I can generate)
+
+
+# commit and push
+git add .
+git commit -m "Initial WhiteTee Co. store scaffold"
+git push origin main
+```
+
+
+Then go to [Vercel](https://vercel.com/), import this repo, set environment variables (`STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET`, `NEXT_PUBLIC_SITE_URL`), and deploy.
+
+
+---
+
+
+👉 Which do you want me to do right now: split files, zip repo, or show you the full step-by-step GitHub + Vercel deployment process?
